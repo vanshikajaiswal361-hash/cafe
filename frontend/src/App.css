@@ -1,0 +1,55 @@
+/* CafÃ© Lunaire â shared surface styles (theme variables live in index.css) */
+
+.arch-frame {
+  border-radius: 999px 999px 28px 28px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.55);
+}
+
+.dot-leader {
+  flex: 1 1 auto;
+  border-bottom: 1px dotted var(--border-prominent);
+  opacity: 0.65;
+  margin: 0 0.75rem;
+  transform: translateY(-4px);
+}
+
+.wax-seal {
+  filter: drop-shadow(0 4px 8px rgba(90, 20, 30, 0.4));
+}
+
+.img-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hover-lift {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-prominent);
+  box-shadow: 0 24px 50px -24px rgba(0, 0, 0, 0.35);
+}
+
+.tab-btn {
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+.tab-btn:hover { border-color: var(--border-prominent); color: var(--text-primary); }
+.tab-btn.active {
+  background: var(--text-primary);
+  color: var(--bg-base);
+  border-color: var(--text-primary);
+}
